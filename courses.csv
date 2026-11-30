@@ -1,0 +1,350 @@
+﻿serial_number,Certification Name,Issuing Organization,Exam Code,Required Proctored Exam?,Official Cert Link,معتمد/غير معتمد
+1,The Complete Full Stack Web Development Bootcamp,Udemy,,No,Udemy,معتمد
+2,endpoint security,Networking academy,-,No,Cisco Networking Academy,معتمد
+3,network defense,Networking academy,-,Yes,Cisco Networking Academy,معتمد
+4,attack lab,EC-COUNCIL,-,No,EC-Council Labs,معتمد
+5,burp suite,EC-COUNCIL,-,No,EC-Council Burp Suite,معتمد
+6,deep web,EC-COUNCIL,-,No,EC-Council Deep Web,معتمد
+7,machine learning,EC-COUNCIL,-,No,EC-Council Machine Learning,معتمد
+8,OSINT,EC-COUNCIL,-,No,EC-Council OSINT,معتمد
+9,OWASP,EC-COUNCIL,-,Yes,EC-Council OWASP,معتمد
+10,red team,EC-COUNCIL,-,Yes,EC-Council Red Team,معتمد
+11,risk mangement,EC-COUNCIL,-,No,EC-Council Risk Management,معتمد
+12,SOC,EC-COUNCIL,-,No,EC-Council SOC Training,معتمد
+13,network security defense masterclass- secure enterprises,UDEMY,-,No,Udemy Network Security,معتمد
+14,SOC Job,EC‑Council,-,No,EC-Council SOC Training,معتمد
+15,SOC Analyst Level 1 & 2 Masterclass,Udemy,-,No,Udemy SOC Analyst,معتمد
+16,Learn Ethical Hacking from Scratch,Udemy,-,No,Udemy Ethical Hacking,معتمد
+17,Network Security Defense Masterclass – Secure Enterprises,Udemy,-,No,Udemy Network Security,معتمد
+18,Zero-Trust,EC‑Council,-,No,EC-Council Zero Trust,معتمد
+19,Data Science Essentials,Cisco Networking Academy,DSE,No,https://skillsforall.com,معتمد
+20,Machine Learning A-Z: Python & R + ChatGPT Prize 2025,Udemy,-,No,https://www.udemy.com/course/machinelearning/,معتمد
+21,AWS Cloud Practitioner,Amazon AWS,CLF-C01,Yes,https://aws.amazon.com/certification/certified-cloud-practitioner/,معتمد
+22,AWS Machine Learning Specialty,Amazon AWS,MLS-C01,Yes,https://aws.amazon.com/certification/certified-machine-learning-specialty/,معتمد
+23,AWS Solutions Architect Associate,Amazon AWS,SAA-C03,Yes,https://aws.amazon.com/certification/certified-solutions-architect-associate/,معتمد
+24,Azure Administrator,Microsoft,AZ-104,Yes,https://learn.microsoft.com/en-us/certifications/azure-administrator/,معتمد
+25,CEH (Certified Ethical Hacker),EC-Council,312-50,Yes (Pearson VUE / Remote),https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/,معتمد
+26,Certified Information Security Manager (CISM),ISACA,CISM,Yes (PSI / Remote),https://www.isaca.org/credentialing/cism,معتمد
+27,Certified Information Systems Auditor (CISA),ISACA,CISA,Yes (PSI / Remote),https://www.isaca.org/credentialing/cisa,معتمد
+28,Certified Kubernetes Administrator (CKA),CNCF,CKA,Yes (Online proctored),https://www.cncf.io/certification/cka/,معتمد
+29,Cisco CCNA,Cisco,200-301,"Yes (Pearson VUE, ~120 min)",https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html,معتمد
+30,CISSP,(ISC)²,CISSP,"Yes (Pearson VUE, ~3 hrs)",https://www.isc2.org/certifications/cissp,معتمد
+31,CompTIA A+,CompTIA,220-1101/1102,Yes (2 exams),https://www.comptia.org/certifications/a,معتمد
+32,CompTIA CASP+ (SecurityX),CompTIA,CAS-005,Yes,https://www.comptia.org/certifications/securityx,معتمد
+33,CompTIA Cloud+,CompTIA,CV0-004,Yes,https://www.comptia.org/certifications/cloud,معتمد
+34,CompTIA CySA+,CompTIA,CS0-003,Yes,https://www.comptia.org/certifications/cybersecurity-analyst,معتمد
+35,CompTIA Network+,CompTIA,N10-009,Yes,https://www.comptia.org/certifications/network,معتمد
+36,CompTIA PenTest+,CompTIA,PT0-003,Yes,https://www.comptia.org/certifications/pentest,معتمد
+37,CompTIA Security+,CompTIA,SY0-701,"Yes (Pearson VUE, 90 min)",https://www.comptia.org/en/certifications/security/,معتمد
+38,Docker Certified Associate,Docker,DCA,Yes,https://www.docker.com/certification/,معتمد
+39,GSDC Certified MLOps Professional,GSDC,—,Yes,https://www.gsdcouncil.org/certified-mlops-professional,معتمد
+40,Huawei HCIA-AI,Huawei,H13-311,Yes,https://e.huawei.com/en/talent/#/cert,معتمد
+41,Microsoft Azure AI Fundamentals,Microsoft,AI-900,Yes,https://learn.microsoft.com/en-us/certifications/azure-ai-fundamentals/,معتمد
+42,Microsoft Azure Fundamentals,Microsoft,AZ-900,Yes,https://learn.microsoft.com/en-us/certifications/azure-fundamentals/,معتمد
+43,Oracle Cloud Infrastructure Architect Associate,Oracle,1Z0-1072,Yes,https://education.oracle.com,معتمد
+44,Red Hat RHCE,Red Hat,EX294,Yes,https://www.redhat.com/en/services/certification/rhce,معتمد
+45,Red Hat RHCSA,Red Hat,EX200,Yes,https://www.redhat.com/en/services/certification/rhcsa,معتمد
+46,DP-900: Azure Data Fundamentals,Microsoft,DP-900,Yes,https://learn.microsoft.com/en-us/certifications/azure-data-fundamentals/,معتمد
+47,DP-203: Azure Data Engineer,Microsoft,DP-203,Yes,https://learn.microsoft.com/en-us/certifications/azure-data-engineer/,معتمد
+48,AI-102: Azure AI Engineer,Microsoft,AI-102,Yes,https://learn.microsoft.com/en-us/certifications/azure-ai-engineer/,معتمد
+49,AWS Certified AI Practitioner,Amazon AWS,AIF-C01,Yes,https://aws.amazon.com/certification/certified-ai-practitioner/,معتمد
+50,AWS Data Engineer Associate,Amazon AWS,DEA-C01,Yes,https://aws.amazon.com/certification/certified-data-engineer-associate/,معتمد
+51,AWS Machine Learning Engineer Associate,Amazon AWS,MLA-C01,Yes,https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/,معتمد
+52,Oracle Cloud Infrastructure 2025 Architect Associate,Oracle,1Z0-1072-25,Yes,https://education.oracle.com/oracle-cloud-infrastructure-2025-architect-associate/pexam_1Z0-1072-25,معتمد
+53,Oracle Cloud Infrastructure 2025 Architect Professional,Oracle,1Z0-1094-25,Yes,https://education.oracle.com/oracle-cloud-infrastructure-2025-architect-professional/pexam_1Z0-1094-25,معتمد
+54,Oracle Database SQL Certified Associate,Oracle,1Z0-071,Yes,https://education.oracle.com/oracle-database-sql-certified-associate/pexam_1Z0-071,معتمد
+55,Oracle Database Administration I,Oracle,1Z0-082,Yes,https://education.oracle.com/oracle-database-administration-i/pexam_1Z0-082,معتمد
+56,Oracle Cloud Infrastructure 2025 Data Science Professional,Oracle,1Z0-1110-25,Yes,https://education.oracle.com/oracle-cloud-infrastructure-2025-data-science-professional/pexam_1Z0-1110-25,معتمد
+57,Oracle Cloud Infrastructure 2025 DevOps Professional,Oracle,1Z0-1109-25,Yes,https://education.oracle.com/oracle-cloud-infrastructure-2025-devops-professional/pexam_1Z0-1109-25,معتمد
+58,Oracle Cloud Infrastructure 2025 Networking Professional,Oracle,1Z0-1124-25,Yes,https://education.oracle.com/oracle-cloud-infrastructure-2025-networking-professional/pexam_1Z0-1124-25,معتمد
+59,Cisco CCST Networking,Cisco,100-150,Yes,https://www.cisco.com/site/us/en/learn/training-certifications/certifications/entry/technician-ccst-networking.html,معتمد
+60,Cisco CCNP Enterprise Core (ENCOR),Cisco,350-401,Yes,https://www.cisco.com/site/us/en/learn/training-certifications/certifications/professional/ccnp-enterprise.html,معتمد
+61,Cisco CCNP Enterprise Advanced Routing (ENARSI),Cisco,300-410,Yes,https://www.cisco.com/site/us/en/learn/training-certifications/certifications/professional/ccnp-enterprise.html,معتمد
+62,Cisco CCNP Security Core (SCOR),Cisco,350-701,Yes,https://www.cisco.com/site/us/en/learn/training-certifications/certifications/professional/ccnp-security.html,معتمد
+63,Cisco CCNP Data Center Core (DCCOR),Cisco,350-601,Yes,https://www.cisco.com/site/us/en/learn/training-certifications/certifications/professional/ccnp-data-center.html,معتمد
+64,Cisco CCIE Enterprise Infrastructure,Cisco,Lab Exam,Yes (Lab),https://www.cisco.com/site/us/en/learn/training-certifications/certifications/expert/ccie-enterprise-infrastructure.html,معتمد
+65,Cisco CCIE Security,Cisco,Lab Exam,Yes (Lab),https://www.cisco.com/site/us/en/learn/training-certifications/certifications/expert/ccie-security.html,معتمد
+66,Cisco CCIE Data Center,Cisco,Lab Exam,Yes (Lab),https://www.cisco.com/site/us/en/learn/training-certifications/certifications/expert/ccie-data-center.html,معتمد
+67,Juniper JNCIA-Junos (Associate),Juniper Networks,JN0-105,Yes,https://www.juniper.net/us/en/training/certification/tracks/junos/jncia-junos.html,معتمد
+68,Juniper JNCIS-ENT (Enterprise Specialist),Juniper Networks,JN0-351,Yes,https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html,معتمد
+69,Juniper JNCIS-SP (Service Provider Specialist),Juniper Networks,JN0-363,Yes,https://www.juniper.net/us/en/training/certification/tracks/service-provider-routing-switching/jncis-sp.html,معتمد
+70,Juniper JNCIP-ENT (Enterprise Professional),Juniper Networks,JN0-649,Yes,https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncip-ent.html,معتمد
+71,Juniper JNCIS-SEC (Security Specialist),Juniper Networks,JN0-335,Yes,https://www.juniper.net/us/en/training/certification/tracks/security/jncis-sec.html,معتمد
+72,Juniper JNCIA-DC (Data Center Associate),Juniper Networks,JN0-280,Yes,https://www.juniper.net/us/en/training/certification/tracks/data-center/jncia-dc.html,معتمد
+73,Juniper JNCIA-MistAI (AI-Driven Enterprise),Juniper Networks,JN0-251,Yes,https://www.juniper.net/us/en/training/certification/tracks/mist-ai/jncia-mistai.html,معتمد
+74,Juniper JNCIE-ENT (Enterprise Expert),Juniper Networks,Lab Exam,Yes (Lab),https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncie-ent.html,معتمد
+75,OSCP (Offensive Security Certified Professional),Offensive Security,OSCP,Yes,https://www.offsec.com/courses/pen-200/,معتمد
+76,GIAC Security Essentials (GSEC),SANS/GIAC,GSEC,Yes,https://www.giac.org/certifications/security-essentials-gsec/,معتمد
+77,GIAC Certified Incident Handler (GCIH),SANS/GIAC,GCIH,Yes,https://www.giac.org/certifications/certified-incident-handler-gcih/,معتمد
+78,GIAC Penetration Tester (GPEN),SANS/GIAC,GPEN,Yes,https://www.giac.org/certifications/penetration-tester-gpen/,معتمد
+79,Fortinet NSE 4 - FortiGate Security,Fortinet,NSE 4,Yes,https://www.fortinet.com/training/certification,معتمد
+80,IEEE Professional Software Developer (PSD),IEEE Computer Society,PSD,Yes,https://www.computer.org/product/education/professional-software-developer-certification,معتمد
+81,ISTQB Certified Tester Foundation Level (CTFL),ISTQB,CTFL,Yes,https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/,معتمد
+82,ISTQB Advanced Level Test Analyst (CTAL-TA),ISTQB,CTAL-TA,Yes,https://istqb.org/certifications/,معتمد
+83,PMI Project Management Professional (PMP),PMI,PMP,Yes,https://www.pmi.org/certifications/project-management-pmp,معتمد
+84,PMI Certified Associate in Project Management (CAPM),PMI,CAPM,Yes,https://www.pmi.org/certifications/certified-associate-capm,معتمد
+85,Professional Scrum Master I (PSM I),Scrum.org,PSM I,Yes (Online),https://www.scrum.org/assessments/professional-scrum-master-i-certification,معتمد
+86,Professional Scrum Product Owner I (PSPO I),Scrum.org,PSPO I,Yes (Online),https://www.scrum.org/assessments/professional-scrum-product-owner-i-certification,معتمد
+87,AWS Certified DevOps Engineer Professional,Amazon AWS,DOP-C02,Yes,https://aws.amazon.com/certification/certified-devops-engineer-professional/,معتمد
+88,Microsoft DevOps Engineer Expert (AZ-400),Microsoft,AZ-400,Yes,https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/,معتمد
+89,GitHub Actions Certification,GitHub,GitHub Actions,Yes (Online),https://resources.github.com/learn/certifications/,معتمد
+90,KCNA - Kubernetes and Cloud Native Associate,CNCF / Linux Foundation,KCNA,Yes,https://training.linuxfoundation.org/certification/kcna/,معتمد
+91,CDMP – Fundamentals,DAMA International,CDMP-F,Yes,https://www.dama.org/content/cdmp,معتمد
+92,DevOps Foundation (DOFD),DevOps Institute,DOFD,Yes,https://www.devopsinstitute.com/certifications/devops-foundation/,معتمد
+93,SRE Foundation (SREF),DevOps Institute,SREF,Yes,https://www.devopsinstitute.com/certifications/sre-foundation/,معتمد
+94,GitHub Foundations,GitHub,GH-900,Yes,https://learn.github.com/certification/GHF,معتمد
+95,Cloud Digital Leader,Google Cloud,CDL,Yes,https://cloud.google.com/certification/cloud-digital-leader,معتمد
+96,CPRE Foundation Level,IREB,CPRE-FL,Yes,https://www.ireb.org/en/cpre/foundation-level/,معتمد
+97,Agile Tester,ISTQB / iSQI,CTFL-AT,Yes,https://www.istqb.org/certifications/agile-tester,معتمد
+98,A4Q SDET,iSQI,A4Q-SDET,Yes,https://isqi.org/A4Q-Software-Development-Engineer-in-Test-SDET/,معتمد
+99,OCEB 2 Fundamental,OMG,OMG-OCEB2-FUND100,Yes,https://www.omg.org/certification/bpm/,معتمد
+100,OCUP 2 Foundation (UML),OMG,OMG-OCUP2-FOUND100,Yes,https://www.omg.org/certification/uml/,معتمد
+101,OCSMP Model User (SysML),OMG,OMG-OCSMP-MU100,Yes,https://www.omg.org/certification/sysml/,معتمد
+102,BPMN 2.0 Certification – Fundamental,OMG,OMG-OCEB2-FUND100,Yes,https://www.omg.org/certifications/bpmn-certification.htm,معتمد
+103,PCEP – Certified Entry-Level Python Programmer,Python Institute,PCEP-30-02,Yes,https://pythoninstitute.org/pcep,معتمد
+104,SAFe Agilist (SA),Scaled Agile,SA,Yes,https://scaledagile.com/certification/safe-agilist/,معتمد
+105,SAFe Practitioner (SP),Scaled Agile,SP,Yes,https://scaledagile.com/certification/safe-practitioner/,معتمد
+106,Certified ScrumMaster (CSM),Scrum Alliance,CSM,Yes,https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster,معتمد
+107,TOGAF Enterprise Architecture Foundation,The Open Group,OG0-091,Yes,https://www.opengroup.org/togaf,معتمد
+108,ArchiMate Foundation,The Open Group,OGA-031,Yes,https://www.opengroup.org/certifications/archimate,معتمد
+109,CPUX-F (Usability and UX – Foundation),UXQB,CPUX-F,Yes,https://uxqb.org/en/certification,معتمد
+110,CPSA - Foundation Level,iSAQB,CPSA-F,Yes,https://www.isaqb.org/certifications/foundation-level/,معتمد
+111,Business Architecture,The Open Group,O-BA,Yes,https://www.opengroup.org/certifications,معتمد
+112,ITIL 4 Foundation,Axelos / PeopleCert,ITIL4-F,Yes,https://www.axelos.com/certifications/itil-service-management/itil-4-foundation,معتمد
+113,PRINCE2 Agile Foundation,Axelos / PeopleCert,PRINCE2-AF,Yes,https://www.axelos.com/certifications/prince2-agile,معتمد
+114,Certified in Cybersecurity (CC),ISC2,CC,Yes,https://www.isc2.org/certifications/cc,معتمد
+115,IC3 Digital Literacy Certification,Certiport,IC3 GS6,Yes,https://certiport.pearsonvue.com/Certifications/IC3/Digital-Literacy-Certification/Overview.aspx,معتمد
+116,Entry Certificate in Business Analysis (ECBA),IIBA,ECBA,Yes,https://www.iiba.org/certification/iiba-certifications/ecba/,معتمد
+117,Linux Foundation Certified IT Associate (LFCA),Linux Foundation,LFCA,Yes,https://training.linuxfoundation.org/certification/lfca/,معتمد
+118,FinOps Certified Practitioner (FOCP),Linux Foundation,FOCP,Yes,https://training.linuxfoundation.org/certification/finops-certified-practitioner-focp/,معتمد
+119,COBIT 2019 Foundation,ISACA,COBIT-F,Yes,https://www.isaca.org/credentialing/cobit,معتمد
+120,CompTIA CASP+,CompTIA,CAS-004,"Yes (Pearson VUE, 165 min, advanced practical, online/in-center)",https://www.comptia.org/en/certifications/comptia-advanced-security-practitioner/,معتمد
+121,CompTIA Linux+,CompTIA,XK0-005,"Yes (Pearson VUE, 90 min, online/in-center)",https://www.comptia.org/en/certifications/linux/,معتمد
+122,SSCP,(ISC)²,SSCP,"Yes (Pearson VUE, 3 hrs, online/in-center)",https://www.isc2.org/certifications/sscp,معتمد
+123,CCSP,(ISC)²,CCSP,"Yes (Pearson VUE, 3 hrs, online/in-center)",https://www.isc2.org/certifications/ccsp,معتمد
+124,CEH v13,EC-Council,312-50,"Yes (Pearson VUE or EC-Council portal, 4 hrs, 125 MCQ, remote/in-center)",https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/,معتمد
+125,CHFI,EC-Council,312-49,"Yes (Pearson VUE, 4 hrs, online/in-center)",https://www.eccouncil.org/train-certify/computer-hacking-forensic-investigator-chfi/,معتمد
+126,OSCP,Offensive Security,OSCP,"Yes (Online proctored, 24-hr hands-on lab exam + report)",https://www.offensive-security.com/pwk-oscp/,معتمد
+127,GSEC,GIAC,GSEC,"Yes (Remote proctored, 4–5 hrs, open-book)",https://www.giac.org/certifications/security-essentials-gsec/,معتمد
+128,GCIH,GIAC,GCIH,"Yes (Remote proctored, 4–5 hrs, open-book)",https://www.giac.org/certifications/certified-incident-handler-gcih/,معتمد
+129,Cisco CCNP Enterprise,Cisco,350-401 + concentration,"Yes (Pearson VUE, 120 min per exam, online/in-center)",https://www.cisco.com,معتمد
+130,Cisco CCIE,Cisco,Various,"Yes (Written + 8-hr lab, in-person lab exam)",https://www.cisco.com,معتمد
+131,Cisco CyberOps Associate,Cisco,200-201,"Yes (Pearson VUE, 120 min, online/in-center)",https://www.cisco.com,معتمد
+132,Microsoft AZ-900,Microsoft,AZ-900,"Yes (Pearson VUE, 60 min, online/in-center)",https://learn.microsoft.com,معتمد
+133,Microsoft AZ-104,Microsoft,AZ-104,"Yes (Pearson VUE, 120 min, labs included)",https://learn.microsoft.com,معتمد
+134,Microsoft AZ-204,Microsoft,AZ-204,"Yes (Pearson VUE, 120 min, coding scenarios)",https://learn.microsoft.com,معتمد
+135,Microsoft AZ-500,Microsoft,AZ-500,"Yes (Pearson VUE, 120 min, online/in-center)",https://learn.microsoft.com,معتمد
+136,Microsoft AI-102,Microsoft,AI-102,"Yes (Pearson VUE, 100–120 min, practical labs)",https://learn.microsoft.com,معتمد
+137,AWS Developer Associate,AWS,DVA-C02,"Yes (Pearson VUE/PSI, 130 min, online/in-center)",https://aws.amazon.com,معتمد
+138,AWS Solutions Architect Professional,AWS,SAP-C02,"Yes (Pearson VUE/PSI, 180 min, advanced scenarios)",https://aws.amazon.com,معتمد
+139,Google Cloud Engineer,Google,,"Yes (Remote proctored, 120 min, online)",https://cloud.google.com,معتمد
+140,Google Cloud Architect,Google,,"Yes (Remote proctored, 120 min, online)",https://cloud.google.com,معتمد
+141,Oracle Java SE Developer,Oracle,1Z0-819,"Yes (Pearson VUE, 90 min, online/in-center)",https://education.oracle.com,معتمد
+142,Kubernetes CKA,CNCF,CKA,"Yes (Online proctored, 2 hrs, performance-based)",https://www.cncf.io,معتمد
+143,Kubernetes CKAD,CNCF,CKAD,"Yes (Online proctored, 2 hrs, coding tasks)",https://www.cncf.io,معتمد
+144,Kubernetes CKS,CNCF,CKS,"Yes (Online proctored, 2 hrs, security-focused labs)",https://www.cncf.io,معتمد
+145,Terraform Associate,HashiCorp,3,"Yes (Online proctored, 60 min)",https://developer.hashicorp.com,معتمد
+146,VMware VCP-DCV,VMware,2V0,"Yes (Pearson VUE, 135 min, online/in-center)",https://www.vmware.com,معتمد
+147,Snowflake SnowPro,Snowflake,COF-C02,"Yes (Remote proctored, 115 min)",https://www.snowflake.com,معتمد
+148,Palo Alto PCNSE,Palo Alto,PCNSE,"Yes (Pearson VUE, 90 min, online/in-center)",https://www.paloaltonetworks.com,معتمد
+149,Fortinet NSE 4,Fortinet,NSE4,"Yes (Pearson VUE, 105 min, online/in-center)",https://www.fortinet.com,معتمد
+150,Juniper JNCIA,Juniper,JN0-104,"Yes (Pearson VUE, 90 min, online/in-center)",https://www.juniper.net,معتمد
+151,ITIL Foundation,AXELOS,ITIL 4,"Yes (PeopleCert, 60 min, online/in-center)",https://www.axelos.com,معتمد
+152,PMP,PMI,PMP,"Yes (Pearson VUE, 230 min, scenario-based)",https://www.pmi.org,معتمد
+153,GitHub Copilot,Microsoft,GH-300,Yes (Pearson VUE),https://learn.microsoft.com/api/credentials/share/en-us/yaqoutaalsughier-7790/EEC6BDA10B0F87A2?sharingId=640419FEFAF75D60 ,معتمد
+154,Data Analysis Fundamentals ,Udacity,,No,https://www.udacity.com/certificate/e/099a3046-6e3a-11f0-a29c-f7c2a49dd5d1 ,معتمد
+155,Certificate of 1 Million Prompters,Dubai Future Foundation,,No,https://omp.dub.ai/certificate/tMwE2DvU9C1L ,معتمد
+156,Firefly (Adobe Firefly Services Qualified Credential),Adobe,AD2-E901 ,Certiport   45-60 minutes,https://certifiedprofessional.adobe.com/firefly,معتمد
+157,Illustrator,Adobe,(v 29.x),Certiport   45-60 minutes,https://certifiedprofessional.adobe.com/express,معتمد
+158,Photoshop,Adobe,(v 27.x),Certiport   45-60 minutes,https://certiport.pearsonvue.com/Educator-resources/Exam-details,معتمد
+159,Premiere Pro,Adobe,(v 26.x),Certiport   45-60 minutes,https://certiport.pearsonvue.com/Certifications/Adobe/ACP/Certify.aspx#premiere,معتمد
+160,Adobe animate,Adobe,(v 26.x),Certiport   45-60 minutes,https://certiport.pearsonvue.com/Educator-resources/Exam-details/Exam-releases?ot=collapseACPro,معتمد
+162,Cloud Computing ,Pearson IT Specialist Certification,ITS-201,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+163,HTML5 Application Development ,Pearson IT Specialist Certification,ITS-402,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+164,Java ,Pearson IT Specialist Certification,ITS-403,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+165,HTML and CSS ,Pearson IT Specialist Certification,ITS-401,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+166,Computational Thinking ,Pearson IT Specialist Certification,ITS-101,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+167,Device Configuration and Management,Pearson IT Specialist Certification,ITS-304,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+168,Data Analytics,Pearson IT Specialist Certification,ITS-303,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+169,Databases,Pearson IT Specialist Certification,ITS-302,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+170,Cybersecurity ,Pearson IT Specialist Certification,ITS-301,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+171,Microsoft 365 Fundamentals,Microsoft,MS-900,Certiport   45-60 minutes,https://compasscloud.certiport.com/scheduler/exams-catalog?_gl=1*1j9y9zr*_ga*MTE3NDk2ODA5NS4xNzc0OTAyNzU0*_ga_SR42ZZTGDN*czE3NzQ5NTA0MTMkbzIkZzEkdDE3NzQ5NTEzMzYkajYwJGwwJGgw,معتمد
+172,Microsoft Power Platform Fundamentals,Microsoft,PL-900,W3schools 60 minutes,https://certiport.pearsonvue.com/Educator-resources/Exam-details/Exam-lengths,معتمد
+174,CompTIA IT Fundamentals+ (ITF+),CompTIA,FC0-U61,✅ Yes (Pearson VUE test center or OnVUE online),comptia.org/certifications/it-fundamentals,معتمد
+175,AWS Certified Cloud Practitioner,Amazon Web Services,CLF-C02,✅ Yes (Pearson VUE test center or online proctored),aws.amazon.com/certification/certified-cloud-practitioner,معتمد
+176,Google Cloud Digital Leader,Google Cloud,GCDL,✅ Yes (Online-proctored or onsite Pearson VUE),cloud.google.com/learn/certification/cloud-digital-leader,معتمد
+177,Cisco Certified Network Associate (CCNA),Cisco,200-301,✅ Yes (Pearson VUE proctored exam),cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html,معتمد
+178,Oracle Certified Professional: Java SE Programmer,Oracle,1Z0-829,✅ Yes (Pearson VUE proctored exam),education.oracle.com/java-se-17-developer,معتمد
+179,AWS Certified Solutions Architect – Associate,Amazon Web Services,SAA-C03,✅ Yes (Pearson VUE test center or online proctored),aws.amazon.com/certification/certified-solutions-architect-associate,معتمد
+180,Microsoft Certified: Azure Administrator Associate,Microsoft,AZ-104,✅ Yes (Pearson VUE proctored exam),learn.microsoft.com/credentials/certifications/azure-administrator,معتمد
+181,Google Associate Cloud Engineer,Google Cloud,ACE,✅ Yes (Online-proctored or onsite Pearson VUE),cloud.google.com/certification/cloud-engineer,معتمد
+182,CompTIA CySA+ (Cybersecurity Analyst),CompTIA,CS0-003,✅ Yes (Pearson VUE test center or online proctoring),comptia.org/certifications/cybersecurity-analyst,معتمد
+183,Certified Ethical Hacker (CEH),EC-Council,312-50,✅ Yes (EC-Council approved testing center or online proctoring),eccouncil.org/programs/certified-ethical-hacker-ceh,معتمد
+184,CAPM (Certified Associate in Project Management),PMI,CAPM,✅ Yes (Online proctored via Pearson VUE or test center),pmi.org/certifications/certified-associate-capm,معتمد
+185,ISTQB Foundation Level,ISTQB,CTFL,Yes (Online / Center),https://www.istqb.org/certifications/certified-tester-foundation-level,معتمد
+186,Oracle Certified Foundations Associate (Java),Oracle,1Z0-811,Yes (Online / Pearson VUE),https://education.oracle.com/java-foundations,معتمد
+187,Meta Front-End Developer Professional Certificate,Meta,-,No (Course-based on Coursera),https://www.coursera.org/professional-certificates/meta-front-end-developer,معتمد
+188,Meta Back-End Developer Professional Certificate,Meta,-,No (Course-based),https://www.coursera.org/professional-certificates/meta-back-end-developer,معتمد
+212,Introduction to Computer Graphics,L70309241,Autodesk Certified Professional in 3ds Max for Design,Autodesk,ACP-3dsMax,معتمد
+213,Interactive 2D Animation Techniques,L70309242,Adobe Certified Professional in Visual Design using Animate,Adobe,ACP-Animate,معتمد
+214,Interactive Computer Graphics,L70309341,Unity Certified Associate: Game Developer,Unity Technologies,UCA-GameDev,معتمد
+215,Introduction to Game Development,L70309256,Unity Certified Associate: Game Developer,Unity Technologies,UCA-GameDev,معتمد
+238,IT Fundamentals+,CompTIA,FC0-U61,Yes (Pearson VUE),https://www.comptia.org/certifications/it-fundamentals,معتمد
+239,Excel Associate / Expert,Microsoft,220-1101,Yes (Pearson VUE),https://www.comptia.org/certifications/a,معتمد
+240,MOS (Microsoft Office Specialist),Microsoft,MO-200 / MO-201,Yes (Certiport Center),https://learn.microsoft.com/certifications,معتمد
+241,IC3 Digital Literacy,Certiport,Varies,Yes,https://certiport.pearsonvue.com,معتمد
+242,Azure Fundamentals,Microsoft,AZ-900,Yes (Pearson VUE),https://learn.microsoft.com/certifications/azure-fundamentals,معتمد
+243,PMP (Project Management Professional),PMI,-,Yes (Pearson VUE),https://www.pmi.org/certifications/project-management-pmp,معتمد
+244,Microsoft Power BI Data Analyst,Microsoft,PL-300,Yes,https://learn.microsoft.com/certifications/power-bi-data-analyst-associate,معتمد
+245,Oracle Database SQL,Oracle,1Z0-071,Yes,https://education.oracle.com,معتمد
+246,A+,CompTIA,220-1101,Yes (Pearson VUE),https://www.comptia.org/certifications/a,معتمد
+247,Network+,CompTIA,N10-008,Yes (Pearson VUE),https://www.comptia.org/certifications/network,معتمد
+248,Security+,CompTIA,SY0-701,"Yes (Pearson VUE, 90 min, online/in-center)",https://www.comptia.org/en/certifications/security/,معتمد
+249,Linux+ V8,CompTIA,XK0-006,Yes (Pearson VUE test center or OnVUE remote proctoring),https://www.comptia.org/link/deb41917a7c84e769f11cd3d31c44ff5.aspx,معتمد
+250,eJPT,INE,eJPT,"No (48 hours, browser-based lab environment. No webcam monitoring.)",https://ine.com/security/certifications/ejpt-certification ; https://ine.com/blog/ejptv2-certification-is-here,معتمد
+251,CySA+,CompTIA,CS0-003,Yes (Pearson VUE test center or Pearson OnVUE remote proctoring),https://www.comptia.org/en-us/certifications/cybersecurity-analyst/,معتمد
+252,PenTest+,CompTIA,PT0-003,Yes (Pearson VUE test center or Pearson OnVUE remote proctoring),https://www.comptia.org/certifications/pentest,معتمد
+253,Power Platform Fundamentals,Microsoft,PL-900,https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/,"Yes (Pearson VUE, 45 min)",معتمد
+254,Microsoft Security Fundamentals,Microsoft,SC-900,https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/,"Yes (Pearson VUE, 45 min)",معتمد
+255,Microsoft Data Fundamentals,Microsoft,DP-900,https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/,"Yes (Pearson VUE, 45 min)",معتمد
+256,Microsoft AI Fundamentals,Microsoft,AI-900,https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/,"Yes (Pearson VUE, 45 min)",معتمد
+257,Cisco CCST Cybersecurity,Cisco,100-160,https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician/index.html,"Yes (Pearson VUE / Certiport, 50 min)",معتمد
+258,Google IT Support Professional Certificate,Google (Coursera),,https://www.coursera.org/professional-certificates/google-it-support,No (course completion only),معتمد
+259,Google Data Analytics Certificate,Google (Coursera),,https://www.coursera.org/professional-certificates/google-data-analytics,No (course completion only),معتمد
+260,Meta Front-End Developer Certificate,Meta (Coursera),,https://www.coursera.org/professional-certificates/meta-front-end-developer,No (course completion only),معتمد
+261,Oracle Cloud Infrastructure Foundations,Oracle,1Z0-1085,https://education.oracle.com/oracle-cloud-infrastructure-foundations-associate,Yes (Pearson VUE),معتمد
+262,Fortinet NSE 1-3,Fortinet,NSE 1-3,https://training.fortinet.com/,No (self-paced online),معتمد
+263,IBM Data Analyst Professional Certificate,IBM (Coursera),,https://www.coursera.org/professional-certificates/ibm-data-analyst,No (course completion only),معتمد
+264,IBM AI Engineering Certificate,IBM (Coursera),,https://www.coursera.org/professional-certificates/ai-engineer,No (course completion only),معتمد
+265,Salesforce Administrator,Salesforce,ADM-201,https://trailhead.salesforce.com/en/credentials/administrator,Yes (proctored),معتمد
+266,ICDL,أكاديمية عرب / مراكز معتمدة,Module-specific,,https://icdl.org/icdl-certification/,معتمد
+270,aws cloud computing practitioner,amazon web services,CLF-C02,,https://aws.amazon.com/certification/certified-cloud-practitioner/,معتمد
+271,Microsoft Azure Fundamentals AZ-900,وزارة الاقتصاد الرقمي والريادة - إنجاز,AZ-900,,https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/,معتمد
+272,Microsoft Azure Data Fundamentals,Microsoft,DP-900,,https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/,معتمد
+273,Azure Administrator Associate,Microsoft,AZ-104,,https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/,معتمد
+274,Azure AI Engineer Associate,Microsoft,AI-102,,https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/,معتمد
+275,Power BI Data Analyst Associate,Microsoft,PL-300,,https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/,معتمد
+276,AWS AI Practitioner,AWS,AIF-C01,,https://aws.amazon.com/certification/certified-ai-practitioner/,معتمد
+277,AWS Certified Developer – Associate,AWS,DVA-C02 (الكود الصحيح الحالي),,https://aws.amazon.com/certification/certified-developer-associate/,معتمد
+278,Python Essentials 1,Cisco Networking Academy,—,,https://www.netacad.com/courses/python-essentials-1,معتمد
+279,Python Essentials 2,Cisco Networking Academy,—,,https://www.netacad.com/courses/python-essentials-2,معتمد
+280,JavaScript Essentials 1,Cisco Networking Academy,—,,https://www.netacad.com/courses/javascript-essentials-1,معتمد
+281,JavaScript Essentials 2,Cisco Networking Academy,—,,https://www.netacad.com/courses/javascript-essentials-2,معتمد
+282,HTML Essentials,Cisco Networking Academy,—,,https://www.netacad.com/courses/html-essentials,معتمد
+283,CSS Essentials,Cisco Networking Academy,—,,https://www.netacad.com/courses/css-essentials,معتمد
+284,C++ Essentials 1,Cisco Networking Academy,—,,https://www.netacad.com/courses/c-essentials-1,معتمد
+285,C++ Essentials 2,Cisco Networking Academy,—,,https://www.netacad.com/courses/c-essentials-2,معتمد
+286,C++ Advanced,Cisco Networking Academy,—,,https://www.netacad.com/courses/c-advanced,معتمد
+287,Ethical Hacker,Cisco Networking Academy,—,,https://www.netacad.com/courses/ethical-hacker,معتمد
+288,Industrial Cybersecurity Essentials,Cisco Networking Academy,—,,https://www.netacad.com/courses/industrial-cybersecurity,معتمد
+289,Industrial Networking Essentials,Cisco Networking Academy,—,,https://www.netacad.com/courses/industrial-networking-essentials,معتمد
+290,Data Analytics Essentials,Cisco Networking Academy,—,,https://www.netacad.com/courses/data-analytics-essentials,معتمد
+291,IT Essentials,Cisco Networking Academy,—,,https://www.netacad.com/courses/it-essentials,معتمد
+292,Certified Red Team Professional (CRTP),Pentester Academy,No Formal Code,No (report submission within 48 hours),https://www.alteredsecurity.com/post/certified-red-team-professional-crtp,معتمد
+293,Nutanix Certified Associate (NCA),Nutanix,NCA-6.10,Yes (remote online proctoring or in-person PSI),https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-associate-v6-11,معتمد
+294,Introduction to Business Analytics with R,Coursera,,No (course-based),https://www.coursera.org/learn/introduction-to-business-analytics,معتمد
+295,SupplyChain Analytics Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/supply-chain-analytics,معتمد
+296,Developing Industrial Internet of Things Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/developing-industrial-iot,معتمد
+297,Developing Secure IoT Applications,Coursera,,No (course-based),https://www.coursera.org/learn/developing-secure-iot-applications,معتمد
+298,IBM Full Stack Software Developer Professional Certificate,Coursera,,No (course-based),https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer,معتمد
+299,Java Programming and Software Engineering Fundamentals Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/java-programming,معتمد
+300,Google Advanced Data Analytics Professional Certificate,Coursera,,No (course-based),https://www.coursera.org/professional-certificates/google-advanced-data-analytics,معتمد
+301,Software Testing and Automation Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/software-testing-automation,معتمد
+302,IBM Applied Data Science Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/applied-data-science,معتمد
+303,IBM Machine Learning Professional Certificate,Coursera,,No (course-based),https://www.coursera.org/professional-certificates/ibm-machine-learning,معتمد
+304,Machine Learning Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/machine-learning,معتمد
+305,Data Mining Specialization,Coursera,,No (course-based),https://www.coursera.org/specializations/data-mining,معتمد
+306,Penetration Testing Specialist,Hack The Box Academy,No Formal Code,No (hands-on + report),https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist,معتمد
+307,HTB Certified Defensive Security Analyst (HTB CDSA),Hack The Box Academy,No Formal Code,No (hands-on + report),https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst,معتمد
+308,Robotic Process Automation (RPA),Coursera,,No (course-based),https://www.coursera.org/specializations/roboticprocessautomation,معتمد
+309,Robotic Process Automation (RPA) AND DATA ANALYTICS,Coursera,,No (course-based),https://www.coursera.org/specializations/roboticprocessautomation,معتمد
+310,AI Agents and Agentic AI in Python,Coursera,,No (course-based),https://www.coursera.org/specializations/ai-agents-python,معتمد
+311,Github and IBM RAG,Coursera,,No (course-based),https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai,معتمد
+312,Github and Robotic Process Automation (RPA),Coursera,,No (course-based),https://www.coursera.org/specializations/roboticprocessautomation,معتمد
+313,AWS Certified Solutions Architect - Associate,AWS,SAA-C03,"Yes (Pearson VUE, ~130 min)",https://aws.amazon.com/certification/certified-solutions-architect-associate/,معتمد
+314,Cisco Certified Network Professional (CCNP) Security,Cisco,350-701 SCOR + concentration,"Yes (Pearson VUE, ~120 min)",https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html,معتمد
+315,ISO 27001 Lead Implementer,PECB,ISO27001LI,Yes (PECB proctored exam),https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer,معتمد
+316,AWS Certified Data Engineer – Associate,AWS,DEA-C01,"Yes (Pearson VUE, online or in-person)",https://aws.amazon.com/certification/certified-data-engineer-associate/,معتمد
+317,AWS Certified Machine Learning Engineer – Associate,AWS,MLA-C01,"Yes (Pearson VUE, online or in-person)",https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/,معتمد
+318,SAP Certified - Implementation Consultant - End-to-End Business Processes,SAP,C_IEE2E_2404,Yes (currently proctored),https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-for-the-intelligent-enterprise,معتمد
+319,OSWP : PEN-210: Wireless Network Attacks,OffSec,PEN-210,"Yes (3 hrs 45 min, real-time proctored via VPN)",https://www.offsec.com/courses/pen-210/,معتمد
+320,Certified in Risk and Information Systems Control (CRISC),ISACA,No Formal Code,Yes (PSI centers or remote proctoring),https://www.isaca.org/credentialing/crisc,معتمد
+321,Foundations of User Experience (UX) Design,Coursera Plattform,3114JLWMUGSK.,No,https://www.coursera.org/account/accomplishments/verify/3I14JLWMUGSK,معتمد
+322,Advanced Python Development Techniques,Coursera Plattform,PYLC4LYLHVOT,No,https://www.coursera.org/account/accomplishments/verify/PYLC4LYLHV0T,معتمد
+323,Generative AI: Introduction and Applications,Coursera Plattform,NJ4LKB0MK2SN,No,https://www.coursera.org/account/accomplishments/verify/NJ4LKB0MK2SN,معتمد
+324,Requirements Gathering in Business Analysis,Coursera Plattform,ODDOXIPYNVYV.,No,https://www.coursera.org/account/accomplishments/verify/0DDQXIPYNVYV,معتمد
+325,MS: Azure AI fundamentals,Microsoft,AI-900,Yes,https://learn.microsoft.com/en-us/credentials/certifications/resources/studyguides/ai-900,معتمد
+326,eWPTX: Web Application Penetration Tester eXtreme,INE,eWPTXv3,Yes,https://ine.com/security/certifications/ewptx-certification,معتمد
+327,Certified Associate in Project Management,Project Management Institute,CAPM,Yes,https://www.pmi.org/certifications/certified-associate-capm,معتمد
+328,Certified Incident Responder,INE,eCIR,Yes,https://ine.com/security/certifications/ecir-certification,معتمد
+329,Junior Penetration Tester,INE,eJPT,Yes,https://ine.com/security/certifications/ejpt-certification,معتمد
+330,"Certified Associate, JAVA SE 8 Programmer",Oracle,1Z0-809,Yes,https://education.oracle.com/java-se-8-programmer-ii/pexam_1Z0-809,معتمد
+331,ISTQB Certification,JSTQB,CTFL 4.0,Yes,https://istqb.org/certifications/,معتمد
+332,Certified CyberDefender (CCD / now CCDL2),CyberDefenders,CCDL2,"Yes (CyberDefenders browser-based exam, 48 hrs, hands-on practical)",https://cyberdefenders.org/certifications/certified-cyberdefender-level2/,معتمد
+333,Red Team Analyst (CRTA),CyberWarFare Labs,CRTA,"Yes (CWL portal, 6 hrs, hands-on practical exam)",https://cyberwarfare.live/product/red-team-analyst-crta/,معتمد
+334,HTB Certified Penetration Testing Specialist (CPTS),Hack The Box,CPTS,"Yes (HTB Academy portal, hands-on exam lab, up to 10 days + report submission)",https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist,معتمد
+335,HCIA - AI V4.0,Huawei,H13-311,"Yes (Pearson VUE, 90 min, in-center)",https://edu.huaweicloud.com/intl/en-us/certificationindex/career/aie.html,معتمد
+336,eCDFP Certification,INE,eCDFP,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/ecdfp-certification,معتمد
+337,eCIR Certification,INE,eCIR,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/ecir-certification,معتمد
+338,eCTHP Certification,INE,eCTHP,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/ecthp-certification,معتمد
+339,eJPT Certification,INE,eJPT,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/ejpt-certification,معتمد
+340,eMAPT Certification,INE,eMAPT,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/emapt-certification,معتمد
+341,eWPT Certification,INE,eWPT,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/ewpt-certification,معتمد
+342,eWPTX Certification,INE,eWPTX,"Yes (INE Security portal, hands-on practical exam)",https://ine.com/security/certifications/ewptx-certification,معتمد
+343,Administering Windows Server Hybrid Core Infrastructure,Microsoft,AZ-800,"Yes (Pearson VUE, official Microsoft exam, online/in-center)",https://learn.microsoft.com/en-us/credentials/certifications/exams/az-800/,معتمد
+344,Microsoft Certified: Azure AI Fundamentals,Microsoft,AI-900,"Yes (Pearson VUE, official Microsoft exam, online/in-center)",https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/,معتمد
+353,CCNA Cisco Networking Academy,Al-Hussein Bin Talal University,Training Course,120 Training Hours,https://www.ahu.edu.jo/,معتمد
+354,CCNP Security,Cisco,350-701,Yes,https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/professional/ccnp-security.html,معتمد
+355,eWPT,eLearnSecurity,,Yes,https://elearnsecurity.com/product/ewpt-certification/,معتمد
+356,eCDFP,eLearnSecurity,,Yes,https://elearnsecurity.com/product/ecdfp-certification/,معتمد
+357,Project Management Professional (PMP),PMI (Project Management Institute),PMP,Yes,https://www.pmi.org/certifications/project-management-pmp,معتمد
+358,Certified Associate in Project Management (CAPM),PMI (Project Management Institute),CAPM,Yes,https://www.pmi.org/certifications/certified-associate-capm,معتمد
+359,Microsoft Certified: Azure Fundamentals,Microsoft,AZ-900,Yes,https://learn.microsoft.com/en-us/certifications/azure-fundamentals/,معتمد
+360,Microsoft Certified: Azure Security Engineer Associate,Microsoft,AZ-500,Yes,https://learn.microsoft.com/en-us/certifications/azure-security-engineer/,معتمد
+361,IBM Data Science Professional Certificate,IBM,,No,https://www.coursera.org/professional-certificates/ibm-data-science,معتمد
+362,Machine Learning by Andrew Ng,Coursera (Stanford),,No,https://www.coursera.org/learn/machine-learning,معتمد
+363,AI for Business Leaders,Coursera,,No,https://www.coursera.org/learn/ai-for-business,معتمد
+364,Neural Networks and Deep Learning,DeepLearning.AI,,No,https://www.coursera.org/learn/neural-networks-deep-learning,معتمد
+365,Deep Learning Specialization,DeepLearning.AI,,No,https://www.coursera.org/specializations/deep-learning,معتمد
+366,Convolutional Neural Networks,DeepLearning.AI,,No,https://www.coursera.org/learn/convolutional-neural-networks,معتمد
+367,Natural Language Processing Specialization,DeepLearning.AI,,No,https://www.coursera.org/specializations/natural-language-processing,معتمد
+368,Certified Associate Python Programmer (PCAP),OpenEDG Python Institute,PCAP,Yes,https://pythoninstitute.org/pcap,معتمد
+369,Certified Professional Python Programming Level 1 (PCPP1),OpenEDG Python Institute,PCPP1,Yes,https://pythoninstitute.org/pcpp1,معتمد
+370,Certified Professional Python Programming Level 2 (PCPP2),OpenEDG Python Institute,PCPP2,Yes,https://pythoninstitute.org/pcpp2,معتمد
+371,Oracle Database PL/SQL Developer Certified Professional,Oracle,,Yes,https://education.oracle.com/oracle-database-pl-sql-developer-certified-professional/trackp_203,معتمد
+372,Machine Learning with Python (IBM),IBM,,No,https://www.coursera.org/learn/machine-learning-with-python,معتمد
+373,Data Science Tools (IBM),IBM,,No,https://www.coursera.org/learn/open-source-tools-for-data-science,معتمد
+374,AWS Certified Machine Learning - Specialty,Amazon Web Services (AWS),MLS-C01,Yes (Online proctored or test center),https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html,معتمد
+375,Google Data Analytics Professional Certificate,Google / Coursera,"N/A (No official exam code, completion-based)",No (Course completion certificate),https://www.coursera.org/professional-certificates/google-data-analytics,معتمد
+376,Google AI For Everyone,Google / Coursera,"N/A (No official exam code, completion-based)",No (Course completion certificate),https://www.coursera.org/learn/ai-for-everyone,معتمد
+377,Machine Learning with Python: COMPLETE COURSE FOR BEGINNERS,Coursera / IBM,"N/A (No official exam code, completion-based)",No (Course completion certificate),https://www.coursera.org/learn/machine-learning-with-python,معتمد
+378,TensorFlow Developer Certificate,TensorFlow (Google),N/A (Official performance test),Yes (Hands‑on evaluation),https://www.tensorflow.org/certificate,معتمد
+379,Natural Language Processing with Classification and Vector Spaces,DeepLearning.AI / Coursera,N/A (Completion-based certificate),No,https://www.coursera.org/learn/classification-vector-spaces-in-nlp,معتمد
+380,Introduction to Computer Vision and Image Processing,Coursera / IBM,N/A (Completion-based certificate),No,Introduction to Computer Vision and Image Processing | Coursera,معتمد
+381,Introduction to Artificial Intelligence with Python,Harvard University (HarvardX),, project-based,CS50’s Introduction to Artificial Intelligence with Python | Harvard Online,معتمد
+382,Applied Data Science with Python – ,University of Michigan / Coursera,, project-based,Applied Data Science with Python | Coursera,معتمد
+383,Data Mining,University of Illinois Urbana-Champaign عبر edX,,Assignments+ project-based,https://www.edx.org/learn/data-mining,معتمد
+384,IBM Data Science Professional Certificate / ,IBM/,,Assignments+ project-based,https://www.coursera.org/professional-certificates/ibm-data-science,معتمد
+385,IBM Big Data Engineer Professional Certificate,IBM/,,Assignments+ project-based,https://www.coursera.org/professional-certificates/ibm-data-engineer,معتمد
+386,Natural Language Processing with Deep Learning,Stanford / Coursera,,Assignments+ project-based,https://web.stanford.edu/class/cs224n,معتمد
+387,Convolutional Neural Networks for Visual Recognition / ,Coursera / edX,,Assignments+ project-based,Convolutional Neural Networks | Coursera,معتمد
+388,Robotics Foundations I - Robot Modeling,edX,,No,https://www.edx.org,معتمد
+389,Computer Vision,Coursera,,No,https://www.coursera.org,معتمد
+390,UMBC: NoSQL Databases,edX,,No,https://www.edx.org,معتمد
+391,Data Scientist Professional Certificate,edX (Microsoft Track),,No,https://www.edx.org,معتمد
+392,AWS Certified Cloud,Amazon Web,CLF-C01,"Yes (Pearson VUE,",https://aws.amazon.com/certification/certified-cloud-practitioner/,معتمد
+394,AWS Certified,Amazon Web,SCS-C01,"Yes (Pearson VUE,",https://aws.amazon.com/certification/certified-security-specialty/,معتمد
+396,"Microsoft Azure Security, Compliance & Identity Fundamentals",Microsoft,SC-900,Yes (Online proctored or Pearson VUE),https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/?practice-assessment-type=certification,معتمد
+398,AWS Certified Security – Specialty (Prep Course),Coursera,,No,https://www.coursera.org,معتمد
+399,Cyber Security: Essentials for Forensics,Coursera,,No,https://www.coursera.org,معتمد
+400,Certified Ethical Hacker (CEH v13),EC-Council,312-50,Yes (Pearson VUE),https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/,معتمد
+401,Certified Network Defender (CND),EC-Council,312-38,Yes (Pearson VUE),https://www.eccouncil.org/programs/certified-network-defender-cnd/,معتمد
+402,eJPT (Junior Penetration Tester),INE,eJPT,Yes (Online),https://ine.com/learning/certifications/ejpt,معتمد
+403,Fortinet NSE 1 & 2 (Network Security Associate),Fortinet,"NSE 1, NSE 2",No (Free online),https://training.fortinet.com/,معتمد
+404,Microsoft Azure Fundamentals (AZ-900),Microsoft,AZ-900,Yes (Pearson VUE),https://learn.microsoft.com/en-us/certifications/azure-fundamentals/,معتمد
+405,Azure Developer Associate,Microsoft,AZ-204,Yes (Pearson VUE),https://learn.microsoft.com/en-us/certifications/azure-developer/,معتمد
+406,Oracle Certified Professional: Java SE 17 Developer,Oracle,1Z0-829,Yes (Pearson VUE),https://education.oracle.com/java-se-17-developer,معتمد
+407,GitHub Foundations Certification,GitHub,—,Yes (Online proctored),https://resources.github.com/training/certifications/,معتمد
+408,Scrum Foundation Professional Certificate (SFPC),CertiProf,—,No (Online),https://certiprof.com/pages/scrum-foundation-professional-certificate-sfpc,معتمد
+409,Google Professional Data Engineer,Google,PDE,Yes (Pearson VUE),https://cloud.google.com/certification/data-engineer,معتمد
+410,AI Fundamentals (AI-900),Microsoft,AI-900,Yes (Pearson VUE),https://learn.microsoft.com/en-us/certifications/azure-ai-fundamentals/,معتمد
